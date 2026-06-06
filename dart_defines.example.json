@@ -1,0 +1,4 @@
+{
+  "API_BASE_URL": "https://your-backend.example.com/CRMapp",
+  "API_TOKEN": "your-api-token-here"
+}
